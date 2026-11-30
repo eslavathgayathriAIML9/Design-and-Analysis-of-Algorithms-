@@ -93,3 +93,19 @@ Kruskal’s algorithm is a greedy algorithm used to find the Minimum Spanning Tr
 
 Conclusion:
 Kruskal’s algorithm provides an efficient way to find the minimum-cost spanning tree of a connected weighted graph. By selecting the smallest possible edges without creating cycles, it produces an MST with minimum total weight. It is especially useful for network design, road connections, computer networks, and communication systems where minimizing connection cost is important.
+
+PRACTICLE:5
+Summary of 0/1 Knapsack Problem:
+The 0/1 Knapsack Problem is a dynamic programming problem used to select items to maximize the total profit without exceeding the given knapsack capacity.
+- Each item has a weight and a profit (value).
+- We can either select an item (1) or reject it (0).
+- An item cannot be selected partially.
+- The total weight of selected items must not exceed the knapsack capacity.
+- Dynamic Programming is used to find the optimal solution efficiently.
+- The DP table stores the maximum profit for different capacities and items.
+
+- 
+Conclusion:
+The 0/1 Knapsack Problem is an important application of Dynamic Programming. It helps find the maximum profit by selecting the best combination of items within the given capacity. It avoids unnecessary repeated calculations and provides an optimal solution.
+
+In short: The main objective of the 0/1 Knapsack Problem is to maximize profit while keeping the total weight within the given capacity.
